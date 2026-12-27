@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D13"/>
+      <stop offset="100%" stop-color="#151824"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FB7299"/>
+      <stop offset="55%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#23ADE5"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7299" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FB7299" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#23ADE5" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#23ADE5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="1198" height="338" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
+    <ellipse cx="1010" cy="45" rx="320" ry="230" fill="url(#glowPink)"/>
+    <ellipse cx="880" cy="290" rx="280" ry="200" fill="url(#glowCyan)"/>
+    <ellipse cx="1160" cy="230" rx="220" ry="200" fill="url(#glowViolet)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)"/>
+    <!-- frosted glass decorative card on right -->
+    <g transform="translate(905,66) rotate(6)">
+      <rect x="0" y="0" width="230" height="210" rx="20" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+      <circle cx="46" cy="52" r="20" fill="url(#accentBar)" opacity="0.9"/>
+      <rect x="80" y="40" width="110" height="10" rx="5" fill="#E6E9F0" opacity="0.85"/>
+      <rect x="80" y="58" width="74" height="8" rx="4" fill="#B4BAC8" opacity="0.7"/>
+      <line x1="24" y1="96" x2="206" y2="96" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+      <rect x="24" y="118" width="14" height="14" rx="4" fill="#FB7299"/>
+      <rect x="50" y="121" width="125" height="8" rx="4" fill="#B4BAC8" opacity="0.65"/>
+      <rect x="24" y="148" width="14" height="14" rx="4" fill="#23ADE5"/>
+      <rect x="50" y="151" width="96" height="8" rx="4" fill="#B4BAC8" opacity="0.65"/>
+      <rect x="150" y="138" width="56" height="30" rx="15" fill="#FB7299" opacity="0.92"/>
+      <circle cx="191" cy="153" r="11" fill="#FFFFFF"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="24" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+  <!-- Minimal TV logo -->
+  <g transform="translate(64,40) scale(0.58)" stroke="#FB7299" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="20" y1="4" x2="28" y2="14"/>
+    <line x1="48" y1="4" x2="40" y2="14"/>
+    <rect x="4" y="14" width="60" height="46" rx="12"/>
+    <line x1="22" y1="33" x2="22" y2="41" stroke-width="4.2"/>
+    <line x1="46" y1="33" x2="46" y2="41" stroke-width="4.2"/>
+  </g>
+  <text x="112" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" letter-spacing="2.2" fill="#FB7299">BILIROAMING 1.8.0  ·  BILICLEAN DESIGN</text>
+  <text x="62" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" letter-spacing="-1.2"><tspan font-size="58" font-weight="600">哔哩漫游</tspan><tspan dx="16" font-size="42" font-weight="500">BiliRoaming</tspan></text>
+  <text x="64" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" fill="#B4BAC8">樱澈毛玻璃 UI  ·  适配官方粉版 9.25.0 与 HD 2.5.1  ·  Android 15 – 17 免 Root 增强</text>
+  <!-- Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500">
+    <rect x="64" y="236" width="172" height="38" rx="19" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+    <circle cx="88" cy="255" r="5" fill="#FB7299"/>
+    <text x="102" y="260" fill="#E6E9F0">BiliClean 毛玻璃 UI</text>
+    <rect x="250" y="236" width="158" height="38" rx="19" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+    <circle cx="274" cy="255" r="5" fill="#23ADE5"/>
+    <text x="288" y="260" fill="#E6E9F0">LSPatch v1.2 内嵌</text>
+    <rect x="422" y="236" width="176" height="38" rx="19" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
+    <circle cx="446" cy="255" r="5" fill="#10B981"/>
+    <text x="460" y="260" fill="#E6E9F0">Android 17 实机验证</text>
+  </g>
+</svg>
