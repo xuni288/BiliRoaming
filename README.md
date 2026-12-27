@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-light.svg">
-  <img alt="哔哩漫游 BiliRoaming · BiliClean 樱澈毛玻璃 UI" src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/355c5ca26d5988d7d283182beb677eee4bb7dc91/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/355c5ca26d5988d7d283182beb677eee4bb7dc91/assets/banner-light.svg">
+  <img alt="哔哩漫游 BiliRoaming · BiliClean 樱澈毛玻璃 UI" src="https://raw.githubusercontent.com/xuni288/BiliRoaming/355c5ca26d5988d7d283182beb677eee4bb7dc91/assets/banner-light.svg" width="100%">
 </picture>
 
 **专为新版哔哩哔哩打造的 BiliRoaming 移植增强版 · 免 Root LSPatch 内嵌安装**
