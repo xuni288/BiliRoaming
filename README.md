@@ -8,16 +8,16 @@
 
 **专为新版哔哩哔哩打造的 BiliRoaming 移植增强版 · 免 Root LSPatch 内嵌安装**
 
-[![Release](https://img.shields.io/badge/Release-v1.8.1-D6336C?style=for-the-badge&labelColor=1F2328&logo=github&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.8.2-D6336C?style=for-the-badge&labelColor=1F2328&logo=github&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Hosts](https://img.shields.io/badge/适配宿主-9.25.0_%2F_HD_2.5.1-3B4252?style=for-the-badge&logo=bilibili&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Runtime](https://img.shields.io/badge/LSPatch-v1.2-0E7490?style=for-the-badge&labelColor=1F2328)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Verified](https://img.shields.io/badge/Android_17-实机验证通过-1F883D?style=for-the-badge&logo=android&logoColor=white)](#安装与覆盖升级)
 
 <br>
 
-[![下载手机粉版](https://img.shields.io/badge/下载手机粉版_9.25.0-整包_APK-D6336C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.1.apk)
-[![下载平板 HD](https://img.shields.io/badge/下载平板_HD_2.5.1-整包_APK-1F2328?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.1.apk)
-[![独立模块](https://img.shields.io/badge/独立模块-APK_备用-525866?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliRoaming_1.8.1_module.apk)
+[![下载手机粉版](https://img.shields.io/badge/下载手机粉版_9.25.0-整包_APK-D6336C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk)
+[![下载平板 HD](https://img.shields.io/badge/下载平板_HD_2.5.1-整包_APK-1F2328?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk)
+[![独立模块](https://img.shields.io/badge/独立模块-APK_备用-525866?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliRoaming_1.8.2_module.apk)
 
 [界面预览](#界面预览) · [核心亮点](#核心亮点) · [安装与覆盖升级](#安装与覆盖升级) · [快速上手](#快速上手) · [常见问题](#常见问题)
 
@@ -67,7 +67,7 @@
 | **纯净、无隐藏门控** | 彻底移除「隐藏功能」总开关，原隐藏分类直接可见可开关；清理已失效的死开关与过时入口；移除作者捐赠、QQ / TG 频道等冗余区块。 |
 | **内嵌版本更新检测** | 首页点击版本胶囊 `v1.8.0` 即可检查本仓库最新 Release（纯手动触发，绝不影响列表渲染）；标题栏 GitHub 图标直达本仓库。 |
 
-> **1.8.1 热修复说明**：修复了 1.8.0 在手机粉版 9.25.0 启动时的参数数组越界兼容问题（1.8.1 已通过粉版 9.25.0 实机覆盖升级与运行验证），建议 1.8.0 用户直接覆盖升级本版。
+> **1.8.2 更新说明**：修复了 1.8.0 在粉版 9.25.0 的启动越界问题（1.8.1），并在本版进一步修复粉版「我的」页缺少「哔哩漫游设置」入口、以及旧版隐藏名单误删菜单的问题（均已实机验证）。
 
 ---
 
@@ -77,17 +77,17 @@
 
 | 安装包文件 | 适用客户端（arm64） | 体积 | 类型 |
 |---|---|---:|---|
-| [`BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.1.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.1.apk) | 手机粉版 `9.25.0`（`tv.danmaku.bili`） | 373.8 MB | 内嵌模块整包 |
-| [`BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.1.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.1.apk) | 平板 `HD 2.5.1`（`tv.danmaku.bilibilihd`） | 298.2 MB | 内嵌模块整包 |
-| [`BiliRoaming_1.8.1_module.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.1/BiliRoaming_1.8.1_module.apk) | 任意官方原版客户端（需已有 LSPosed / Vector 框架） | 630 KB | 独立模块备用 |
+| [`BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk) | 手机粉版 `9.25.0`（`tv.danmaku.bili`） | 373.8 MB | 内嵌模块整包 |
+| [`BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk) | 平板 `HD 2.5.1`（`tv.danmaku.bilibilihd`） | 298.2 MB | 内嵌模块整包 |
+| [`BiliRoaming_1.8.2_module.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.2/BiliRoaming_1.8.2_module.apk) | 任意官方原版客户端（需已有 LSPosed / Vector 框架） | 630 KB | 独立模块备用 |
 
 <details>
 <summary><b>查看 SHA-256 完整性校验值</b></summary>
 
 ```text
-2dc7ef101a73ef24ac7ba034fc6dc65f870ef1bb9a382933f900b9b955993dcf  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.1.apk
-80bd1e71ef57f30e319607e01246555e6f02e1a991ef1c12ff060df213111bf5  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.1.apk
-755cf5bc9dc99abfde20c024a216719ba5137ec0575b3e6ce0795a430c34d9a6  BiliRoaming_1.8.1_module.apk
+0a348395045699b46874462dbce0fe122f62b224bfa976407c3c9690d28588c4  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk
+7f0075f9c1582bbc71a098be32e126e91fe6cf96f0cb312788ada476a07d4f68  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk
+e57c4e55cde99b5b3f71863072fe0894ad63edae7ff529302c1025c02f6990f5  BiliRoaming_1.8.2_module.apk
 ```
 
 </details>
