@@ -67,7 +67,7 @@
 | **纯净、无隐藏门控** | 彻底移除「隐藏功能」总开关，原隐藏分类直接可见可开关；清理已失效的死开关与过时入口；移除作者捐赠、QQ / TG 频道等冗余区块。 |
 | **内嵌版本更新检测** | 首页点击版本胶囊 `v1.8.0` 即可检查本仓库最新 Release（纯手动触发，绝不影响列表渲染）；标题栏 GitHub 图标直达本仓库。 |
 
-> **1.8.2 更新说明**：修复了 1.8.0 在粉版 9.25.0 的启动越界问题（1.8.1），并在本版进一步修复粉版「我的」页缺少「哔哩漫游设置」入口、以及旧版隐藏名单误删菜单的问题（均已实机验证）。
+> **1.8.2 更新说明**：修复了 1.8.0 在粉版 9.25.0 的启动越界问题（1.8.1），并在本版进一步修复粉版「我的」页缺少「哔哩漫游设置」入口、、尊重「自定义我的页面」精简隐藏配置（取消自动回滚、修复自定义弹窗勾选下标错位）的问题，均已实机验证。
 
 ---
 
@@ -85,9 +85,9 @@
 <summary><b>查看 SHA-256 完整性校验值</b></summary>
 
 ```text
-0a348395045699b46874462dbce0fe122f62b224bfa976407c3c9690d28588c4  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk
-7f0075f9c1582bbc71a098be32e126e91fe6cf96f0cb312788ada476a07d4f68  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk
-e57c4e55cde99b5b3f71863072fe0894ad63edae7ff529302c1025c02f6990f5  BiliRoaming_1.8.2_module.apk
+b0a121bee2f4045d65c7a72bf9fd6d32ace5debd1132635e07d3025bf9156a6f  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.2.apk
+b529d5b10899cdb2c26d081da8837f98a3d005e1846d28179c3f4d0eee7aa196  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.2.apk
+cd1747eaec3383776fc5551475fde090e87dc27080bc3d956aa5def408eff568  BiliRoaming_1.8.2_module.apk
 ```
 
 </details>
