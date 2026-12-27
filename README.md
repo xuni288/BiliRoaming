@@ -8,16 +8,16 @@
 
 **专为新版哔哩哔哩打造的 BiliRoaming 移植增强版 · 免 Root LSPatch 内嵌安装**
 
-[![Release](https://img.shields.io/badge/Release-v1.8.3-D6336C?style=for-the-badge&labelColor=1F2328&logo=github&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.8.4-D6336C?style=for-the-badge&labelColor=1F2328&logo=github&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Hosts](https://img.shields.io/badge/适配宿主-9.25.0_%2F_HD_2.5.1-3B4252?style=for-the-badge&logo=bilibili&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Runtime](https://img.shields.io/badge/LSPatch-v1.2-0E7490?style=for-the-badge&labelColor=1F2328)](https://github.com/xuni288/BiliRoaming/releases/latest)
 [![Verified](https://img.shields.io/badge/Android_15~17-16KB_对齐支持-1F883D?style=for-the-badge&logo=android&logoColor=white)](#安装与覆盖升级)
 
 <br>
 
-[![下载手机粉版](https://img.shields.io/badge/下载手机粉版_9.25.0-整包_APK-D6336C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.3.apk)
-[![下载平板 HD](https://img.shields.io/badge/下载平板_HD_2.5.1-整包_APK-1F2328?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.3.apk)
-[![独立模块](https://img.shields.io/badge/独立模块-APK_备用-525866?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliRoaming_1.8.3_module.apk)
+[![下载手机粉版](https://img.shields.io/badge/下载手机粉版_9.25.0-整包_APK-D6336C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.4.apk)
+[![下载平板 HD](https://img.shields.io/badge/下载平板_HD_2.5.1-整包_APK-1F2328?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.4.apk)
+[![独立模块](https://img.shields.io/badge/独立模块-APK_备用-525866?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliRoaming_1.8.4_module.apk)
 
 [界面预览](#界面预览) · [核心亮点](#核心亮点) · [安装与覆盖升级](#安装与覆盖升级) · [快速上手](#快速上手) · [常见问题](#常见问题)
 
@@ -62,12 +62,12 @@
 
 | | |
 |---|---|
-| **BiliClean 樱澈毛玻璃 UI** | 纯 Android Framework Views 原生绘制，零第三方库；Android 12+ 跨窗口实时毛玻璃，自动跟随宿主日 / 夜间模式；平板双栏布局，手机底部毛玻璃 Sheet。 |
-| **新版客户端深度适配** | 全面对齐粉版 9.25.0 与 HD 2.5.1：双通道接管底栏与首页框架（经典 `CachedResourceResolver` + `khome`）、补齐详情页同步/异步 gRPC 与 `ViewUnite` 相关推荐过滤、适配 `AutoRefreshComponent` / `DmAdvert` / `theseus2` / HD 评论菜单自由复制与大会员专区隐藏。 |
-| **117 项纯净开关** | 彻底移除「隐藏功能」总开关与冗余区块；1.8.3 针对新版客户端新增 8 项开关（暂停/播完释放音频焦点、隐藏首页右上角热门活动、屏蔽推广气泡与红点、屏蔽「最近使用」栏、屏蔽个性化推荐引导弹窗、关闭动态底栏头像提醒、屏蔽视频下方 AI 推荐卡片、去除评论图片 GIF 角标）及 3 项直播间浮窗净化。 |
-| **内嵌版本更新检测** | 首页点击版本胶囊 `v1.8.3` 即可检查本仓库最新 Release（纯手动触发，绝不影响列表渲染）；标题栏 GitHub 图标直达本仓库。 |
+| **极速冷启动架构（1.8.4 新增）** | 引入 `AuxHookCache` 持久化缓存（消除每次冷启主线程重复解压扫描 31–39 个 DEX，稳态冷启 DEX 解压归零）、两阶段 `JsonHook` 字符串分发、Tier 0 / Tier 1 启动分级与深链同步屏障；手机粉版 9.25.0 稳态冷启提速 **64%**（约 `4.25 s → 1.52 s`），平板 HD 2.5.1 提速 **48%**（`Tier0` 仅 **13–17 ms**）。 |
+| **BiliClean 樱澈毛玻璃 UI & 双启动提示** | 纯 Android Framework Views 原生绘制，零第三方库；Android 12+ 跨窗口实时毛玻璃，自动跟随宿主日 / 夜间模式。1.8.4 全新重设计启动提示：每次冷启顶部轻闪**极简灵动微徽章**（1.6s 轻隐、点击穿透、热切不重复），首次安装弹出**三要点樱澈毛玻璃欢迎卡**（支持一键直达设置）。 |
+| **新版客户端深度适配 · 117 项纯净开关** | 全面对齐粉版 9.25.0 与 HD 2.5.1：双通道接管底栏与首页框架（经典 `CachedResourceResolver` + `khome`）、详情页同步/异步 gRPC 与 `ViewUnite` 相关推荐过滤、11 项直播间浮窗净化、HD 评论自由复制与大会员专区隐藏；1.8.4 在 **0 功能丢失**前提下深度精简 33% 源码文件与 32% 废弃布局资源。 |
+| **内嵌版本更新检测** | 首页点击版本胶囊 `v1.8.4` 即可检查本仓库最新 Release（纯手动触发，绝不影响列表渲染）；标题栏 GitHub 图标直达本仓库。 |
 
-> **1.8.3 更新说明**：彻底修复粉版 9.25.0「自定义底栏」识别为 `未知 (ID)` 及过滤失效问题，并完成粉版 9.25.0 与 HD 2.5.1 全量功能对齐（修复 12 处旧版漏拦/签名漂移 + 3 处实机稳定性问题，新增 8 项功能开关与 3 项直播间浮窗过滤）。粉版 9.25.0 已在 Android 15 实机全量验收通过（`fatals=0`、`E/BiliRoaming=0`）。
+> **1.8.4 更新说明**：完成**极速启动重构**（稳态冷启 0 次 DEX 扫描，符号缓存耗时缩减 **260×–290×**）、**代码深度精简**（源码文件 `87 → 58`，死布局与旧演示图全清，独立模块缩减 24 KB，117 项开关 0 丢失）、**双启动提示樱澈毛玻璃重设计**（极简微徽章 + 首装三要点欢迎卡），并顺手修复开启评论评分/大家都在搜净化时对 Java `MainListReply` 误查 Kotlin getter 的报错。已在 Android 15 手机（粉版 9.25.0）与两台 Android 17 平板（HD 2.5.1）全量实装验收通过（`fatals=0`、`E/BiliRoaming=0`）。
 
 ---
 
@@ -77,17 +77,17 @@
 
 | 安装包文件 | 适用客户端（arm64） | 体积 | 类型 |
 |---|---|---:|---|
-| [`BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.3.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.3.apk) | 手机粉版 `9.25.0`（`tv.danmaku.bili`） | 373.8 MB | 内嵌模块整包 |
-| [`BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.3.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.3.apk) | 平板 `HD 2.5.1`（`tv.danmaku.bilibilihd`） | 298.2 MB | 内嵌模块整包 |
-| [`BiliRoaming_1.8.3_module.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.3/BiliRoaming_1.8.3_module.apk) | 任意官方原版客户端（需已有 LSPosed / Vector 框架） | 648 KB | 独立模块备用 |
+| [`BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.4.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.4.apk) | 手机粉版 `9.25.0`（`tv.danmaku.bili`） | 373.8 MB | 内嵌模块整包 |
+| [`BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.4.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.4.apk) | 平板 `HD 2.5.1`（`tv.danmaku.bilibilihd`） | 298.2 MB | 内嵌模块整包 |
+| [`BiliRoaming_1.8.4_module.apk`](https://github.com/xuni288/BiliRoaming/releases/download/v1.8.4/BiliRoaming_1.8.4_module.apk) | 任意官方原版客户端（需已有 LSPosed / Vector 框架） | 624 KB | 独立模块备用 |
 
 <details>
 <summary><b>查看 SHA-256 完整性校验值</b></summary>
 
 ```text
-9df403ee0b14964ccb0ab73b4f8ac4245c3869c8472d60299ebe4a764dd948b6  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.3.apk
-0b013a88b1c2d20084152b276f553c08ac5e0094a3c631be52ff9fd03f0a91d5  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.3.apk
-682adc1798444a969d523f023516d8534cecf3428f7b06c4a7841496a6854f5e  BiliRoaming_1.8.3_module.apk
+d7856960f3049e66dda267d38c1656a3bb2d8d08be2b8bb3399da31eac61c121  BiliBili_9.25.0_LSPatch1.2_BiliRoaming1.8.4.apk
+6ff32d58115c9fc14fc86836d6c70da23c1021049a01687a079c6a3e7eb882df  BiliBiliHD_2.5.1_LSPatch1.2_BiliRoaming1.8.4.apk
+0d5bbc948ed6b9adf54befd0e4921ea27e7ea960a773a23ff8fd4c655d85e56a  BiliRoaming_1.8.4_module.apk
 ```
 
 </details>
@@ -119,8 +119,8 @@
      # 平板 HD
      adb shell am start -n tv.danmaku.bilibilihd/tv.danmaku.bili.MainActivityV2 --ez biliroaming_start_setting true
      ```
-2. **检查新版本**：进入漫游设置首页，点击顶部卡片中的版本胶囊 `v1.8.3` 即可手动检查；若发现新版本，再次点击版本胶囊即可跳转至本仓库最新 Release 下载页。
-3. **首次冷启动说明**：升级后第一次启动会重扫一次宿主混淆符号（约 1–4 秒），之后自动写入缓存，后续冷启动反查缓存读取仅约 **3–25 毫秒**。
+2. **检查新版本**：进入漫游设置首页，点击顶部卡片中的版本胶囊 `v1.8.4` 即可手动检查；若发现新版本，再次点击版本胶囊即可跳转至本仓库最新 Release 下载页。
+3. **首次冷启动说明**：升级后第一次启动会一次性重建 `hookinfo.pb` 与 `aux_hook_cache.txt` 符号缓存（约 1.9–3.6 秒），之后自动持久化；从第二次冷启起 DEX 解压次数为 **0**，符号读取仅需 **3–14 毫秒**。
 
 ---
 
@@ -139,7 +139,7 @@
 <details>
 <summary><b>为什么打包参数固定用 LSPatch v1.2 和 -l 2（不用 -l 3）？</b></summary>
 
-- **LSPatch v1.2 (build 487)** 内置 Vector 核心（API 102），`liblspatch.so` 已支持 **16 KB ELF 段对齐**，并通过本仓库脚本做 16KB zipalign，可兼容 Android 15 / 16 / 17（Android 15 手机与 Android 17 联想平板实测通过）。
+- **LSPatch v1.2 (build 487)** 内置 Vector 核心（API 102），`liblspatch.so` 已支持 **16 KB ELF 段对齐**，并通过本仓库脚本做 16KB zipalign，可兼容 Android 15 / 16 / 17（Android 15 手机与两台 Android 17 联想平板实测通过）。
 - **`sigBypassLevel = 2`（`-l 2`）**：在 Android 17 上稳定绕过签名验证；不使用 `-l 3` 是因为 svc 层原生 hook 在 Android 17 上有启动 ANR / 原生崩溃风险（已在其它项目的 Android 17 实机中验证）。
 
 </details>
