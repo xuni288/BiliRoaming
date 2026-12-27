@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/main/assets/banner-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/main/assets/banner-light.svg?v=2">
-  <img alt="哔哩漫游 BiliRoaming · BiliClean 樱澈毛玻璃 UI" src="https://raw.githubusercontent.com/xuni288/BiliRoaming/main/assets/banner-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-light.svg">
+  <img alt="哔哩漫游 BiliRoaming · BiliClean 樱澈毛玻璃 UI" src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/banner-light.svg" width="100%">
 </picture>
 
 **专为新版哔哩哔哩打造的 BiliRoaming 移植增强版 · 免 Root LSPatch 内嵌安装**
@@ -32,24 +32,24 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="assets/shot-overview.webp" alt="漫游首页概览：状态卡片与高频总控" width="420"><br>
+      <img src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/shot-overview.webp" alt="漫游首页概览：状态卡片与高频总控" width="420"><br>
       <sub><b>首页概览 · Home Overview</b></sub><br>
       <sub>状态 Hero 卡、已启用统计与 4 枚高频总控，一键直达常用工具</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/shot-category.webp" alt="双栏 Master-Detail 分类列表" width="420"><br>
+      <img src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/shot-category.webp" alt="双栏 Master-Detail 分类列表" width="420"><br>
       <sub><b>双栏导航 · Master-Detail</b></sub><br>
       <sub>左侧 11 个业务分类分组清晰，右侧开关与联动项层次明确</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="assets/shot-filter.webp" alt="毛玻璃首页过滤弹窗" width="420"><br>
+      <img src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/shot-filter.webp" alt="毛玻璃首页过滤弹窗" width="420"><br>
       <sub><b>毛玻璃过滤弹窗 · 正则与胶囊池</b></sub><br>
       <sub>首页 / 动态 / 评论 / 搜索四大过滤统一升级，支持 <code>.*</code> 正则校验</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/shot-subtitle.webp" alt="自定义字幕实时预览画布" width="420"><br>
+      <img src="https://raw.githubusercontent.com/xuni288/BiliRoaming/b27b557cb42a2c87ce24b5cf63089f0a519887a9/assets/shot-subtitle.webp" alt="自定义字幕实时预览画布" width="420"><br>
       <sub><b>自定义字幕 · 实时预览画布</b></sub><br>
       <sub>暗画面 / 亮画面 / 透明格三种画布实时预览字号、描边与偏移</sub>
     </td>
